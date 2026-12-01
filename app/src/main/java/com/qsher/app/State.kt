@@ -66,12 +66,12 @@ class AppState(private val ctx: Context) {
         if (pkg in selected) selected.remove(pkg) else selected.add(pkg)
     }
 
-    fun setShowSystem(v: Boolean) {
+    fun updateShowSystem(v: Boolean) {
         showSystem = v
         prefs.edit().putBoolean("showSystem", v).apply()
     }
 
-    fun setConfirmDelete(v: Boolean) {
+    fun updateConfirmDelete(v: Boolean) {
         confirmDelete = v
         prefs.edit().putBoolean("confirmDelete", v).apply()
     }

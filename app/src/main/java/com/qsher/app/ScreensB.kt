@@ -364,14 +364,14 @@ fun SettingsScreen(st: AppState, host: Host) {
         T("العرض", 13, FontWeight.Bold, Q.GoldL)
         VS(6)
         Column(Modifier.fillMaxWidth().panel(20.dp)) {
-            SwitchRow("إظهار تطبيقات النظام", "ضمن قائمة «الكل» في شاشة التطبيقات", st.showSystem) { st.setShowSystem(it) }
+            SwitchRow("إظهار تطبيقات النظام", "ضمن قائمة «الكل» في شاشة التطبيقات", st.showSystem) { st.updateShowSystem(it) }
         }
         VS(14)
 
         T("الأمان", 13, FontWeight.Bold, Q.GoldL)
         VS(6)
         Column(Modifier.fillMaxWidth().panel(20.dp)) {
-            SwitchRow("تأكيد قبل إلغاء التثبيت", "نافذة تأكيد من Qـ sher قبل أي حذف جماعي", st.confirmDelete) { st.setConfirmDelete(it) }
+            SwitchRow("تأكيد قبل إلغاء التثبيت", "نافذة تأكيد من Qـ sher قبل أي حذف جماعي", st.confirmDelete) { st.updateConfirmDelete(it) }
         }
         VS(14)
 
