@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Qsher" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#FF07100D</item>
+        <item name="android:statusBarColor">#FF0B2B21</item>
+        <item name="android:navigationBarColor">#FF07100D</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
